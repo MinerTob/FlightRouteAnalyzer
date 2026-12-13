@@ -1,0 +1,69 @@
+#version 450
+layout(local_size_x=16,local_size_y=16) in;
+layout(binding=0,std430) readonly buffer Atlas {uint dots[];};
+layout(binding=1,std430) readonly buffer Overlay {uint fg[];};
+layout(binding=2,std430) writeonly buffer Screen {uint dst[];};
+layout(push_constant) uniform Camera {
+ int w,h,sphere,light;
+ float a,b,scale,dpi;
+} c;
+const float pi=3.14159265359;
+float city(vec2 uv,float size){
+ int n=size>2600?4096:size>1300?2048:size>650?1024:512;
+ int offset=n==4096?0:n==2048?16777216:n==1024?20971520:22020096;
+ ivec2 xy=clamp(ivec2(fract(uv.x)*n,uv.y*n),ivec2(0),ivec2(n-1));
+ int idx=offset+xy.y*n+xy.x;
+ return float((dots[idx/4]>>((idx%4)*8))&255u)/255.;
+}
+void main(){
+ ivec2 p=ivec2(gl_GlobalInvocationID.xy);
+ if(p.x>=c.w||p.y>=c.h)return;
+ vec2 d=vec2(p)+.5-vec2(c.w,c.h)*.5;
+ vec3 bg=(c.light&1)!=0?vec3(.9,.95,.985):vec3(.031,.086,.157);
+ vec3 col=bg;
+ vec2 uv;
+ float u,v;
+ bool inside=true;
+ if(c.sphere!=0){
+  vec2 q=d/c.scale;
+  float r=length(q);
+  inside=r<=1.;
+  float f=sqrt(max(0.,1.-r*r));
+  float st=sin(c.b),ct=cos(c.b);
+  u=(c.a+atan(q.x,f*ct+q.y*st))/(2.*pi)+.5;
+  v=asin(clamp(f*st-q.y*ct,-1.,1.));
+  uv=vec2(u,.5-asinh(tan(clamp(v,-1.4844222,1.4844222)))/(2.*pi));
+  float lum=max(0.,dot(vec3(q,f),vec3(-.34,-.38,.86)));
+  col=mix(vec3(.025,.105,.195),vec3(.105,.315,.50),lum);
+  col+=vec3(.06,.31,.45)*pow(r,32.);
+  if(!inside)col=bg+vec3(.025,.18,.27)*exp(-max(0.,r-1.)*c.scale/(9.*c.dpi));
+ }else{
+  uv=d/c.scale+vec2(c.a,c.b);
+  inside=uv.y>=0.&&uv.y<=1.;
+  u=uv.x;v=atan(sinh((.5-uv.y)*2.*pi));
+ }
+ if(inside){
+  float m=city(uv,c.sphere!=0?c.scale*5.:c.scale);
+  if(c.sphere!=0 && abs(v)<1.48443)col=mix(col,vec3(.31,.61,.76),m*.96);
+  if((c.light&2)!=0){
+   vec2 xy=vec2(fract(u),clamp(.5-v/pi,0.,1.))*vec2(5400,2700)-.5;
+   ivec2 ij=ivec2(floor(xy));
+   vec2 f=fract(xy);
+   int x0=(ij.x+5400)%5400,x1=(x0+1)%5400;
+   int top=5570560+5400*clamp(ij.y,0,2699);
+   int bot=5570560+5400*clamp(ij.y+1,0,2699);
+   col=mix(mix(unpackUnorm4x8(dots[top+x0]),unpackUnorm4x8(dots[top+x1]),f.x),
+           mix(unpackUnorm4x8(dots[bot+x0]),unpackUnorm4x8(dots[bot+x1]),f.x),f.y).rgb;
+   if(c.sphere!=0)col*=.78+.22*sqrt(max(0.,1.-dot(d,d)/(c.scale*c.scale)));
+  }
+  float stepSize=c.sphere!=0?15.:clamp(exp2(ceil(log2(23040.*c.dpi/c.scale))),.001,32.);
+  if(stepSize>=16.&&c.sphere==0)stepSize=stepSize>16.?30.:15.;
+  vec2 grid=abs(fract(vec2((u-.5)*360.,degrees(v))/stepSize+.5)-.5)*stepSize;
+  grid.x*=c.sphere!=0?cos(v):1.;
+  float px=min(grid.x,grid.y)*c.scale/(c.sphere!=0?57.29578:360.);
+  col=mix(col,vec3(.35,.64,.81),((c.light&2)!=0?.10:.26)*(1.-smoothstep(.12,.9*c.dpi,px)));
+ }
+ int i=p.y*c.w+p.x;
+ vec4 f=unpackUnorm4x8(fg[i]);
+ dst[i]=packUnorm4x8(vec4(col.bgr*(1.-f.a)+f.rgb,1.));
+}

@@ -1,0 +1,863 @@
+[
+ [
+  "ZSPD",
+  "PVG",
+  "Shanghai Pudong International Airport 上海浦东",
+  31.1434,
+  121.805
+ ],
+ [
+  "ZSSS",
+  "SHA",
+  "Shanghai Hongqiao International Airport 上海虹桥",
+  31.198104,
+  121.33426
+ ],
+ [
+  "ZBAA",
+  "PEK",
+  "Beijing Capital International Airport 北京首都",
+  40.077349,
+  116.596702
+ ],
+ [
+  "ZBAD",
+  "PKX",
+  "Beijing Daxing International Airport 北京大兴",
+  39.501289,
+  116.413967
+ ],
+ [
+  "ZGGG",
+  "CAN",
+  "Guangzhou Baiyun International Airport 广州白云",
+  23.392401,
+  113.299004
+ ],
+ [
+  "ZGSZ",
+  "SZX",
+  "Shenzhen Bao'an International Airport 深圳宝安",
+  22.639474,
+  113.803262
+ ],
+ [
+  "ZUUU",
+  "CTU",
+  "Chengdu Shuangliu International Airport 成都双流",
+  30.558257,
+  103.945966
+ ],
+ [
+  "ZUTF",
+  "TFU",
+  "Chengdu Tianfu International Airport 成都天府",
+  30.31252,
+  104.441284
+ ],
+ [
+  "ZUCK",
+  "CKG",
+  "Chongqing Jiangbei International Airport 重庆江北",
+  29.712254,
+  106.651895
+ ],
+ [
+  "ZPPP",
+  "KMG",
+  "Kunming Changshui International Airport 昆明长水",
+  25.110313,
+  102.936743
+ ],
+ [
+  "ZGKL",
+  "KWL",
+  "Guilin Liangjiang International Airport 桂林两江",
+  25.219828,
+  110.039553
+ ],
+ [
+  "ZJSY",
+  "SYX",
+  "Sanya Phoenix International Airport 三亚凤凰",
+  18.3029,
+  109.412003
+ ],
+ [
+  "ZGHA",
+  "CSX",
+  "Changsha Huanghua International Airport 长沙黄花",
+  28.189199,
+  113.220001
+ ],
+ [
+  "ZHHH",
+  "WUH",
+  "Wuhan Tianhe International Airport 武汉天河",
+  30.774798,
+  114.213723
+ ],
+ [
+  "ZSHC",
+  "HGH",
+  "Hangzhou Xiaoshan International Airport 杭州萧山",
+  30.23609,
+  120.428865
+ ],
+ [
+  "ZSNJ",
+  "NKG",
+  "Nanjing Lukou International Airport 南京禄口",
+  31.735032,
+  118.865949
+ ],
+ [
+  "ZSQD",
+  "TAO",
+  "Qingdao Jiaodong International Airport 青岛胶东",
+  36.361953,
+  120.088171
+ ],
+ [
+  "ZLXY",
+  "XIY",
+  "Xi'an Xianyang International Airport 西安咸阳",
+  34.442207,
+  108.762385
+ ],
+ [
+  "ZWWW",
+  "URC",
+  "Ürümqi Tianshan International Airport 乌鲁木齐",
+  43.913584,
+  87.479372
+ ],
+ [
+  "ZYTL",
+  "DLC",
+  "Dalian Zhoushuizi International Airport 大连周水子",
+  38.965719,
+  121.538477
+ ],
+ [
+  "ZSFZ",
+  "FOC",
+  "Fuzhou Changle International Airport 福州长乐",
+  25.929254,
+  119.672524
+ ],
+ [
+  "ZHCC",
+  "CGO",
+  "Zhengzhou Xinzheng International Airport 郑州新郑",
+  34.526497,
+  113.849165
+ ],
+ [
+  "ZSJN",
+  "TNA",
+  "Jinan Yaoqiang International Airport 济南遥墙",
+  36.857201,
+  117.216003
+ ],
+ [
+  "ZJHK",
+  "HAK",
+  "Haikou Meilan International Airport 海口美兰",
+  19.9349,
+  110.459
+ ],
+ [
+  "ZHNY",
+  "NNY",
+  "Nanyang Jiangying Airport 南阳姜营",
+  32.982696,
+  112.617467
+ ],
+ [
+  "ZGOW",
+  "SWA",
+  "Jieyang Chaoshan International Airport 揭阳潮汕",
+  23.552,
+  116.5033
+ ],
+ [
+  "ZBYN",
+  "TYN",
+  "Taiyuan Wusu International Airport 太原武宿",
+  37.746899,
+  112.627998
+ ],
+ [
+  "ZSOF",
+  "HFE",
+  "Hefei Xinqiao International Airport 合肥新桥",
+  31.98779,
+  116.9769
+ ],
+ [
+  "ZGZJ",
+  "ZHA",
+  "Zhanjiang Wuchuan International Airport 湛江吴川",
+  21.481667,
+  110.590278
+ ],
+ [
+  "ZGBH",
+  "BHY",
+  "Beihai Fucheng Airport 北海福成",
+  21.538659,
+  109.293683
+ ],
+ [
+  "ZGZH",
+  "LZH",
+  "Liuzhou Bailian Airport / Bailian Air Base 柳州白莲",
+  24.2075,
+  109.390999
+ ],
+ [
+  "VMMC",
+  "MFM",
+  "Macau International Airport 澳门",
+  22.149599,
+  113.592003
+ ],
+ [
+  "RCTP",
+  "TPE",
+  "Taiwan Taoyuan International Airport 台北桃园",
+  25.0777,
+  121.233002
+ ],
+ [
+  "RCSS",
+  "TSA",
+  "Taipei Songshan International Airport 台北松山",
+  25.067244,
+  121.552822
+ ],
+ [
+  "RCKH",
+  "KHH",
+  "Kaohsiung International Airport 高雄",
+  22.577101,
+  120.349998
+ ],
+ [
+  "RJAA",
+  "NRT",
+  "Narita International Airport 东京成田",
+  35.76858,
+  140.388714
+ ],
+ [
+  "RJBB",
+  "KIX",
+  "Kansai International Airport 大阪关西",
+  34.427299,
+  135.244003
+ ],
+ [
+  "RJGG",
+  "NGO",
+  "Chubu Centrair International Airport 名古屋",
+  34.858398,
+  136.804993
+ ],
+ [
+  "RJCC",
+  "CTS",
+  "New Chitose Airport 札幌新千岁",
+  42.774753,
+  141.690414
+ ],
+ [
+  "ROAH",
+  "OKA",
+  "Naha International Airport 冲绳那霸",
+  26.192437,
+  127.639804
+ ],
+ [
+  "RJFF",
+  "FUK",
+  "Fukuoka Airport 福冈",
+  33.585899,
+  130.451004
+ ],
+ [
+  "RKSI",
+  "ICN",
+  "Incheon International Airport 首尔仁川",
+  37.469101,
+  126.450996
+ ],
+ [
+  "RKSS",
+  "GMP",
+  "Seoul Gimpo International Airport 首尔金浦",
+  37.5583,
+  126.791
+ ],
+ [
+  "RKPK",
+  "PUS",
+  "Gimhae International Airport 釜山",
+  35.179501,
+  128.938004
+ ],
+ [
+  "VVNB",
+  "HAN",
+  "Noi Bai International Airport 河内",
+  21.221201,
+  105.806999
+ ],
+ [
+  "VVTS",
+  "SGN",
+  "Tan Son Nhat International Airport 胡志明",
+  10.8188,
+  106.652
+ ],
+ [
+  "VVDN",
+  "DAD",
+  "Da Nang International Airport 岘港",
+  16.0439,
+  108.198997
+ ],
+ [
+  "VTBS",
+  "BKK",
+  "Suvarnabhumi Airport 曼谷素万那普",
+  13.6811,
+  100.747002
+ ],
+ [
+  "VTBD",
+  "DMK",
+  "Don Mueang International Airport 曼谷廊曼",
+  13.9126,
+  100.607002
+ ],
+ [
+  "VTSP",
+  "HKT",
+  "Phuket International Airport 普吉",
+  8.113257,
+  98.3174
+ ],
+ [
+  "VTCC",
+  "CNX",
+  "Chiang Mai International Airport 清迈",
+  18.7668,
+  98.962601
+ ],
+ [
+  "WMKK",
+  "KUL",
+  "Kuala Lumpur International Airport 吉隆坡",
+  2.74558,
+  101.709999
+ ],
+ [
+  "WMKP",
+  "PEN",
+  "Penang International Airport 槟城",
+  5.296303,
+  100.276185
+ ],
+ [
+  "WMKJ",
+  "JHB",
+  "Senai International Airport 新山",
+  1.64131,
+  103.669998
+ ],
+ [
+  "WBKK",
+  "BKI",
+  "Kota Kinabalu International Airport 亚庇",
+  5.932743,
+  116.049324
+ ],
+ [
+  "WADD",
+  "DPS",
+  "Denpasar I Gusti Ngurah Rai International Airport 巴厘岛",
+  -8.748409,
+  115.167123
+ ],
+ [
+  "WIII",
+  "CGK",
+  "Soekarno-Hatta International Airport 雅加达",
+  -6.12557,
+  106.655998
+ ],
+ [
+  "WARR",
+  "SUB",
+  "Juanda International Airport 泗水",
+  -7.37983,
+  112.787003
+ ],
+ [
+  "WIDD",
+  "BTH",
+  "Hang Nadim International Airport 巴淡岛",
+  1.12103,
+  104.119003
+ ],
+ [
+  "WSSL",
+  "XSP",
+  "Seletar Airport 新加坡实里达",
+  1.41555,
+  103.86673
+ ],
+ [
+  "RPVM",
+  "CEB",
+  "Mactan Cebu International Airport 宿务",
+  10.309261,
+  123.97974
+ ],
+ [
+  "OTHH",
+  "DOH",
+  "Hamad International Airport 多哈",
+  25.273056,
+  51.608056
+ ],
+ [
+  "OMDB",
+  "DXB",
+  "Dubai International Airport 迪拜",
+  25.24979,
+  55.370992
+ ],
+ [
+  "OMAA",
+  "AUH",
+  "Zayed International Airport 阿布扎比",
+  24.440966,
+  54.649237
+ ],
+ [
+  "VABB",
+  "BOM",
+  "Chhatrapati Shivaji Maharaj International Airport 孟买",
+  19.088699,
+  72.867897
+ ],
+ [
+  "VIDP",
+  "DEL",
+  "Indira Gandhi International Airport 德里",
+  28.55563,
+  77.09519
+ ],
+ [
+  "VOBL",
+  "BLR",
+  "Kempegowda International Airport Bengaluru 班加罗尔",
+  13.1979,
+  77.706299
+ ],
+ [
+  "VOMM",
+  "MAA",
+  "Chennai International Airport 金奈",
+  12.990005,
+  80.169296
+ ],
+ [
+  "VCBI",
+  "CMB",
+  "Bandaranaike International Colombo Airport 科伦坡",
+  7.18076,
+  79.884102
+ ],
+ [
+  "VNKT",
+  "KTM",
+  "Tribhuvan International Airport 加德满都",
+  27.6966,
+  85.3591
+ ],
+ [
+  "VRMM",
+  "MLE",
+  "Velana International Airport 马累",
+  4.19183,
+  73.529099
+ ],
+ [
+  "YSSY",
+  "SYD",
+  "Sydney Kingsford Smith International Airport 悉尼",
+  -33.946098,
+  151.177002
+ ],
+ [
+  "YMML",
+  "MEL",
+  "Melbourne Airport 墨尔本",
+  -37.670732,
+  144.837898
+ ],
+ [
+  "YPPH",
+  "PER",
+  "Perth International Airport 珀斯",
+  -31.9403,
+  115.967003
+ ],
+ [
+  "YBBN",
+  "BNE",
+  "Brisbane International Airport 布里斯班",
+  -27.384199,
+  153.117004
+ ],
+ [
+  "NZAA",
+  "AKL",
+  "Auckland International Airport 奥克兰",
+  -37.01199,
+  174.786331
+ ],
+ [
+  "NZCH",
+  "CHC",
+  "Christchurch International Airport 基督城",
+  -43.489029,
+  172.532065
+ ],
+ [
+  "EGLL",
+  "LHR",
+  "London Heathrow Airport 伦敦希思罗",
+  51.470748,
+  -0.459909
+ ],
+ [
+  "EGKK",
+  "LGW",
+  "London Gatwick Airport 伦敦盖特威克",
+  51.148744,
+  -0.185739
+ ],
+ [
+  "EGCC",
+  "MAN",
+  "Manchester Airport 曼彻斯特",
+  53.349375,
+  -2.279521
+ ],
+ [
+  "LFPG",
+  "CDG",
+  "Charles de Gaulle International Airport 巴黎戴高乐",
+  49.00896,
+  2.554117
+ ],
+ [
+  "LFPO",
+  "ORY",
+  "Paris-Orly Airport 巴黎奥利",
+  48.729499,
+  2.358963
+ ],
+ [
+  "EDDF",
+  "FRA",
+  "Frankfurt Main Airport 法兰克福",
+  50.026706,
+  8.55835
+ ],
+ [
+  "EDDM",
+  "MUC",
+  "Munich Airport 慕尼黑",
+  48.353802,
+  11.7861
+ ],
+ [
+  "EHAM",
+  "AMS",
+  "Amsterdam Airport Schiphol 阿姆斯特丹",
+  52.308601,
+  4.76389
+ ],
+ [
+  "LSZH",
+  "ZRH",
+  "Zürich Airport 苏黎世",
+  47.458056,
+  8.548056
+ ],
+ [
+  "LIRF",
+  "FCO",
+  "Rome–Fiumicino Leonardo da Vinci International Airport 罗马",
+  41.804532,
+  12.251998
+ ],
+ [
+  "LEMD",
+  "MAD",
+  "Adolfo Suárez Madrid–Barajas Airport 马德里",
+  40.493407,
+  -3.572249
+ ],
+ [
+  "LEBL",
+  "BCN",
+  "Josep Tarradellas Barcelona-El Prat Airport 巴塞罗那",
+  41.2971,
+  2.07846
+ ],
+ [
+  "LOWW",
+  "VIE",
+  "Vienna International Airport 维也纳",
+  48.110298,
+  16.5697
+ ],
+ [
+  "LTFM",
+  "IST",
+  "İstanbul Airport 伊斯坦布尔",
+  41.274874,
+  28.732136
+ ],
+ [
+  "UUEE",
+  "SVO",
+  "Sheremetyevo International Airport 莫斯科",
+  55.977486,
+  37.386677
+ ],
+ [
+  "EFHK",
+  "HEL",
+  "Helsinki Vantaa Airport 赫尔辛基",
+  60.318363,
+  24.963341
+ ],
+ [
+  "EKCH",
+  "CPH",
+  "Copenhagen Kastrup Airport 哥本哈根",
+  55.617901,
+  12.656
+ ],
+ [
+  "ENGM",
+  "OSL",
+  "Oslo Airport 奥斯陆",
+  60.193901,
+  11.1004
+ ],
+ [
+  "EIDW",
+  "DUB",
+  "Dublin Airport 都柏林",
+  53.428713,
+  -6.262121
+ ],
+ [
+  "LPPT",
+  "LIS",
+  "Lisbon Humberto Delgado Airport 里斯本",
+  38.7813,
+  -9.13592
+ ],
+ [
+  "KLAX",
+  "LAX",
+  "Los Angeles International Airport 洛杉矶",
+  33.942501,
+  -118.407997
+ ],
+ [
+  "KJFK",
+  "JFK",
+  "John F. Kennedy International Airport 纽约肯尼迪",
+  40.639447,
+  -73.779317
+ ],
+ [
+  "KSEA",
+  "SEA",
+  "Seattle–Tacoma International Airport 西雅图",
+  47.447943,
+  -122.310276
+ ],
+ [
+  "KSFO",
+  "SFO",
+  "San Francisco International Airport 旧金山",
+  37.619806,
+  -122.374821
+ ],
+ [
+  "KORD",
+  "ORD",
+  "Chicago O'Hare International Airport 芝加哥",
+  41.9786,
+  -87.9048
+ ],
+ [
+  "KDFW",
+  "DFW",
+  "Dallas Fort Worth International Airport 达拉斯",
+  32.896801,
+  -97.038002
+ ],
+ [
+  "KATL",
+  "ATL",
+  "Hartsfield Jackson Atlanta International Airport 亚特兰大",
+  33.6367,
+  -84.428101
+ ],
+ [
+  "KDEN",
+  "DEN",
+  "Denver International Airport 丹佛",
+  39.860027,
+  -104.673792
+ ],
+ [
+  "KBOS",
+  "BOS",
+  "Boston Logan International Airport 波士顿",
+  42.36197,
+  -71.0079
+ ],
+ [
+  "KEWR",
+  "EWR",
+  "Newark Liberty International Airport 纽约纽瓦克",
+  40.6894,
+  -74.170545
+ ],
+ [
+  "KIAH",
+  "IAH",
+  "George Bush Intercontinental Airport 休斯敦",
+  29.9844,
+  -95.3414
+ ],
+ [
+  "KLAS",
+  "LAS",
+  "Harry Reid International Airport 拉斯维加斯",
+  36.083361,
+  -115.151817
+ ],
+ [
+  "KMIA",
+  "MIA",
+  "Miami International Airport 迈阿密",
+  25.796011,
+  -80.289751
+ ],
+ [
+  "PHNL",
+  "HNL",
+  "Daniel K. Inouye International Airport 檀香山",
+  21.318387,
+  -157.92567
+ ],
+ [
+  "PANC",
+  "ANC",
+  "Ted Stevens Anchorage International Airport 安克雷奇",
+  61.179004,
+  -149.992561
+ ],
+ [
+  "CYVR",
+  "YVR",
+  "Vancouver International Airport 温哥华",
+  49.193901,
+  -123.183998
+ ],
+ [
+  "CYYZ",
+  "YYZ",
+  "Toronto Pearson International Airport 多伦多",
+  43.675935,
+  -79.629421
+ ],
+ [
+  "CYUL",
+  "YUL",
+  "Montreal / Pierre Elliott Trudeau International Airport 蒙特利尔",
+  45.467837,
+  -73.742294
+ ],
+ [
+  "MMMX",
+  "MEX",
+  "Mexico City Benito Juárez International Airport 墨西哥城",
+  19.435822,
+  -99.07033
+ ],
+ [
+  "SBGR",
+  "GRU",
+  "São Paulo/Guarulhos–Governor André Franco Montoro International Airport 圣保罗",
+  -23.431274,
+  -46.469954
+ ],
+ [
+  "SAEZ",
+  "EZE",
+  "Ezeiza International Airport - Ministro Pistarini 布宜诺斯艾利斯",
+  -34.8222,
+  -58.5358
+ ],
+ [
+  "SCEL",
+  "SCL",
+  "Comodoro Arturo Merino Benítez International Airport 圣地亚哥",
+  -33.390252,
+  -70.794697
+ ],
+ [
+  "FAOR",
+  "JNB",
+  "O.R. Tambo International Airport 约翰内斯堡",
+  -26.140081,
+  28.246801
+ ],
+ [
+  "HECA",
+  "CAI",
+  "Cairo International Airport 开罗",
+  30.111534,
+  31.396694
+ ],
+ [
+  "HAAB",
+  "ADD",
+  "Addis Ababa Bole International Airport 亚的斯亚贝巴",
+  8.97789,
+  38.799301
+ ],
+ [
+  "FACT",
+  "CPT",
+  "Cape Town International Airport 开普敦",
+  -33.97403,
+  18.604333
+ ]
+]
